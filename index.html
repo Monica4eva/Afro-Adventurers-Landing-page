@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afro Adventurer - Find Your Next Career Move</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold text-amber-600">
+                AFRO ADVENTURER
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#features" class="text-gray-700 hover:text-amber-600">Features</a>
+                <a href="#about" class="text-gray-700 hover:text-amber-600">About</a>
+                <a href="#join" class="text-gray-700 hover:text-amber-600">Join</a>
+                <button onclick="document.getElementById('join').scrollIntoView({behavior:'smooth'})" class="bg-black text-white px-6 py-2.5 rounded-lg hover:bg-gray-800">
+                    Get Started
+                </button>
+            </div>
+            <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="md:hidden text-2xl">☰</button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t px-6 py-4">
+            <a href="#features" class="block py-2 text-gray-700">Features</a>
+            <a href="#about" class="block py-2 text-gray-700">About</a>
+            <a href="#join" class="block py-2 text-gray-700">Join</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6">
+                    <div class="inline-block">
+                        <span class="text-sm font-semibold text-amber-600 uppercase bg-amber-50 px-4 py-2 rounded-full">
+                            Launching Soon
+                        </span>
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight">
+                        Explore Career
+                        <br/>
+                        <span class="text-amber-600">
+                            Opportunities
+                        </span>
+                        <br/>
+                        With AfroAdventurer
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 leading-relaxed max-w-xl">
+                        Discover workplaces where you belong. Read honest reviews from POC professionals, see real salary data, and find opportunities that align with your values and career goals.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button onclick="document.getElementById('join').scrollIntoView({behavior:'smooth'})" class="bg-black text-white px-8 py-4 rounded-lg font-semibold hover:bg-gray-800">
+                            Join Waitlist →
+                        </button>
+                        <button onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})" class="border-2 border-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-gray-900 hover:text-white">
+                            Learn More
+                        </button>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="flex gap-8 pt-8 border-t border-gray-200">
+                        <div>
+                            <div class="text-3xl font-bold text-amber-600" id="heroCount">387</div>
+                            <div class="text-sm text-gray-600">Early Supporters</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-amber-600">6</div>
+                            <div class="text-sm text-gray-600">Key Features</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-amber-600">100%</div>
+                            <div class="text-sm text-gray-600">Free to Join</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Content - Hero Image -->
+                <div class="relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <div class="aspect-square bg-gradient-to-br from-amber-100 to-amber-50 flex items-center justify-center p-12">
+                            <svg class="w-full h-full" viewBox="0 0 200 200" fill="none">
+                                <circle cx="100" cy="100" r="80" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.3"/>
+                                <circle cx="100" cy="100" r="60" stroke="#D4A574" stroke-width="2" fill="none" opacity="0.5"/>
+                                <path d="M100 40 L100 160 M60 100 L140 100" stroke="#D4A574" stroke-width="4" stroke-linecap="round"/>
+                                <circle cx="70" cy="70" r="8" fill="#D4A574"/>
+                                <circle cx="130" cy="70" r="8" fill="#D4A574"/>
+                                <circle cx="70" cy="130" r="8" fill="#D4A574"/>
+                                <circle cx="130" cy="130" r="8" fill="#D4A574"/>
+                                <path d="M140 60 L165 35 M145 65 L170 40" stroke="#D4A574" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Cards -->
+                    <div class="absolute -left-4 top-1/4 bg-white p-4 rounded-xl shadow-xl">
+                        <div class="text-2xl mb-1">💼</div>
+                        <div class="text-sm font-semibold">Real Reviews</div>
+                    </div>
+                    
+                    <div class="absolute -right-4 top-2/3 bg-white p-4 rounded-xl shadow-xl">
+                        <div class="text-2xl mb-1">💰</div>
+                        <div class="text-sm font-semibold">Pay Data</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4">
+                    Everything You Need to Find
+                    <span class="text-amber-600"> Your Next Move</span>
+                </h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    A platform built by and for POC professionals, helping you navigate your career with confidence
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        👥
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Anonymous Reviews</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Share and read honest workplace experiences from a POC perspective. Know the real culture before you apply.
+                    </p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        💵
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Salary Transparency</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Access real salary data submitted by professionals. End the guessing game and know your worth.
+                    </p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🎯
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Job Matching</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Get personalized job recommendations based on your profile, skills, and career preferences.
+                    </p>
+                </div>
+
+                <!-- Feature Card 4 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🔍
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Company Search</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Search and explore companies. Read reviews, see salary ranges, and make informed decisions.
+                    </p>
+                </div>
+
+                <!-- Feature Card 5 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        🌟
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Inclusive Culture</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Find workplaces committed to diversity, equity, and creating environments where you can thrive.
+                    </p>
+                </div>
+
+                <!-- Feature Card 6 -->
+                <div class="p-8 rounded-2xl bg-white border-2 border-gray-200 hover:border-amber-500 hover:shadow-xl transition-all">
+                    <div class="w-14 h-14 bg-amber-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        📈
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Career Growth</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Track opportunities for advancement and find roles that support your long-term career goals.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About/Mission Section -->
+    <section id="about" class="py-20 px-6 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                        Built For
+                        <span class="text-amber-600"> POC Professionals</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                        We're creating a platform to help POC professionals avoid harmful workplaces and find supportive, inclusive environments—while enabling pay transparency and career mobility.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                        No more wondering if you'll be the only one. No more accepting lowball offers. No more toxic environments. Your career deserves better.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1">Know Before You Go</h3>
+                                <p class="text-gray-600">Read real experiences from people who look like you</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1">Get Paid What You're Worth</h3>
+                                <p class="text-gray-600">Access transparent salary data to negotiate confidently</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1">Grow Your Career</h3>
+                                <p class="text-gray-600">Find opportunities that align with your goals and values</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-amber-50 to-amber-100 rounded-3xl p-8 lg:p-12">
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-shadow">
+                                <div class="text-3xl mb-2">🎯</div>
+                                <h4 class="font-bold text-lg mb-2">Our Mission</h4>
+                                <p class="text-gray-600 text-sm">Empower POC professionals with the information and tools they need to build fulfilling careers in inclusive environments.</p>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-shadow">
+                                <div class="text-3xl mb-2">💪</div>
+                                <h4 class="font-bold text-lg mb-2">Our Values</h4>
+                                <p class="text-gray-600 text-sm">Transparency, community, equity, and empowerment drive everything we build.</p>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-shadow">
+                                <div class="text-3xl mb-2">🚀</div>
+                                <h4 class="font-bold text-lg mb-2">Our Vision</h4>
+                                <p class="text-gray-600 text-sm">A world where every professional can find workplaces where they belong and thrive.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="join" class="py-20 px-6 bg-black text-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4">
+                    Join The <span class="text-amber-500">Movement</span>
+                </h2>
+                <p class="text-gray-400 text-lg">
+                    Be among the first to access Afro Adventurer when we launch
+                </p>
+            </div>
+
+            <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-8 lg:p-12 border border-amber-900">
+                <form id="waitlistForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Full Name</label>
+                            <input 
+                                type="text" 
+                                id="name"
+                                placeholder="John Doe" 
+                                required
+                                class="w-full px-6 py-4 bg-black border border-gray-700 rounded-xl focus:outline-none focus:border-amber-500 text-white"
+                            >
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="email"
+                                placeholder="john@example.com" 
+                                required
+                                class="w-full px-6 py-4 bg-black border border-gray-700 rounded-xl focus:outline-none focus:border-amber-500 text-white"
+                            >
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-gray-300">I'm most interested in...</label>
+                        <select 
+                            id="interest"
+                            required
+                            class="w-full px-6 py-4 bg-black border border-gray-700 rounded-xl focus:outline-none focus:border-amber-500 text-white"
+                        >
+                            <option value="">Select your primary interest</option>
+                            <option value="job-seeker">Finding inclusive job opportunities</option>
+                            <option value="reviewer">Sharing workplace reviews</option>
+                            <option value="salary">Accessing salary transparency data</option>
+                            <option value="all">All of the above</option>
+                        </select>
+                    </div>
+                    
+                    <button 
+                        type="submit"
+                        class="w-full bg-amber-500 hover:bg-amber-600 text-black font-bold py-4 px-8 rounded-xl transition-all"
+                    >
+                        Join The Waitlist →
+                    </button>
+                    
+                    <p class="text-center text-sm text-gray-400">
+                        Join <span id="waitlistCount" class="text-amber-500 font-semibold">387</span> others already on the list
+                    </p>
+                </form>
+
+                <div id="successMessage" class="hidden mt-8 p-6 bg-green-900 border-2 border-green-500 rounded-xl text-center">
+                    <div class="text-4xl mb-2">🎉</div>
+                    <p class="text-green-300 font-semibold text-lg">Welcome to the family!</p>
+                    <p class="text-gray-300 text-sm mt-2">We'll reach out as soon as we launch.</p>
+                </div>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div class="mt-12 grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="text-3xl mb-2">🔒</div>
+                    <h4 class="font-semibold mb-1">100% Anonymous</h4>
+                    <p class="text-sm text-gray-400">Your reviews stay private</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">💯</div>
+                    <h4 class="font-semibold mb-1">Always Free</h4>
+                    <p class="text-sm text-gray-400">No hidden costs, ever</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">🤝</div>
+                    <h4 class="font-semibold mb-1">Community First</h4>
+                    <p class="text-sm text-gray-400">Built by and for POC pros</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-black border-t border-gray-800 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="md:col-span-2">
+                    <div class="text-2xl font-bold text-amber-500 mb-4">
+                        AFRO ADVENTURER
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Empowering POC professionals to find inclusive workplaces and build fulfilling careers.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="#features" class="block text-gray-400 hover:text-amber-500">Features</a>
+                        <a href="#about" class="block text-gray-400 hover:text-amber-500">About</a>
+                        <a href="#join" class="block text-gray-400 hover:text-amber-500">Join Waitlist</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Connect</h4>
+                    <div class="space-y-2">
+                        <a href="#" class="block text-gray-400 hover:text-amber-500">Twitter</a>
+                        <a href="#" class="block text-gray-400 hover:text-amber-500">LinkedIn</a>
+                        <a href="#" class="block text-gray-400 hover:text-amber-500">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2025 Afro Adventurer™ — All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission
+        document.getElementById('waitlistForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const interest = document.getElementById('interest').value;
+            
+            console.log('Waitlist signup:', { name, email, interest });
+            
+            document.getElementById('successMessage').classList.remove('hidden');
+            document.getElementById('waitlistForm').reset();
+            
+            const counts = document.querySelectorAll('#waitlistCount, #heroCount');
+            counts.forEach(el => {
+                const current = parseInt(el.textContent);
+                el.textContent = current + 1;
+            });
+            
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
